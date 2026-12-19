@@ -1,0 +1,27 @@
+name: SynifyPouchs
+version: 1.0.0
+main: dev.synify.pouchs.SynifyPouchs
+api-version: '1.21'
+authors: [Synify]
+description: Advanced pouch system with 30+ opening animations, custom items and multi-economy rewards.
+softdepend: [Vault, PlayerPoints, PlaceholderAPI, ItemsAdder, Oraxen, Nexo, MMOItems, CoinsEngine, GoldEconomy, CustomEconomy]
+commands:
+  pouchs:
+    description: SynifyPouchs main command
+    aliases: [pouches, pounchs, sp, synifypouchs]
+permissions:
+  synifypouchs.use:
+    default: true
+  synifypouchs.open:
+    default: true
+  synifypouchs.virtual:
+    default: true
+  synifypouchs.admin:
+    default: op
+  synifypouchs.*:
+    default: op
+    children:
+      synifypouchs.use: true
+      synifypouchs.open: true
+      synifypouchs.virtual: true
+      synifypouchs.admin: true

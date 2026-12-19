@@ -1,0 +1,55 @@
+animation:
+  hold-ticks: 30
+
+currencies:
+  money: "eco give {player} {amount}"
+  gold: "p give {player} {amount}" #Playerpoints iam use
+  coins: "coins give {player} {amount}" # just for example
+  gems: "gems give {player} {amount}" # just for example
+
+
+
+
+messages:
+  prefix: "<gradient:#a18cd1:#fbc2eb><bold>SynifyPouchs</bold></gradient> <dark_gray>»</dark_gray> "
+  no-permission: "<red>You do not have permission to do that."
+  no-pouch-permission: "<red>You cannot open this pouch."
+  player-only: "<red>This can only be used in game."
+  unknown-pouch: "<red>Pouch <white>{id}</white> does not exist."
+  unknown-animation: "<red>Animation <white>{id}</white> does not exist."
+  unknown-player: "<red>Player not found."
+  reloaded: "<gradient:#84fab0:#8fd3f4>Configuration, animations and pouches reloaded."
+  given: "<gray>Gave <white>{amount}x</white> {pouch}<gray> to <white>{player}</white>."
+  received: "<gray>You received <white>{amount}x</white> {pouch}<gray>."
+  received-virtual: "<gray>You received <white>{amount}x</white> {pouch}<gray> in your virtual storage."
+  stored: "<gray>Stored <white>{amount}x</white> {pouch}<gray> in your virtual storage."
+  withdrawn: "<gray>Withdrew <white>{amount}x</white> {pouch}<gray>."
+  busy: "<red>You are already opening a pouch."
+  empty-pouch: "<red>This pouch has no rewards configured."
+  opened-bulk: "<gray>Opened <white>{amount}</white> pouches instantly."
+  reward-line: "<dark_gray>» "
+  none-virtual: "<red>You have no virtual pouches."
+  created: "<green>Pouch <white>{id}</white> created."
+  exists: "<red>A pouch with that id already exists."
+  deleted: "<green>Pouch <white>{id}</white> deleted."
+  invalid-id: "<red>Ids may only contain a-z, 0-9 and underscores."
+  invalid-number: "<red>Invalid number."
+  invalid-currency: "<red>That currency is not defined in config.yml under <white>currencies</white>."
+  prompt-hint: "<gray>Type <white>cancel</white> to abort."
+  prompt-cancelled: "<red>Cancelled."
+  item-saved: "<green>Item saved as <white>saved:{id}</white>."
+  hold-item: "<red>Hold an item in your hand."
+  no-cursor: "<red>Put an item on your cursor and click again."
+  test-started: "<gray>Previewing <white>{id}</white>."
+  help:
+    - "<gradient:#a18cd1:#fbc2eb><bold>SynifyPouchs</bold></gradient> <gray>commands"
+    - "<white>/pouchs <gray>- open your virtual pouches"
+    - "<white>/pouchs give <player> <pouch> [amount] [virtual]"
+    - "<white>/pouchs giveall <pouch> [amount] [virtual]"
+    - "<white>/pouchs create <id> <gray>- create a pouch"
+    - "<white>/pouchs delete <id>"
+    - "<white>/pouchs edit [id] <gray>- open the editor"
+    - "<white>/pouchs list"
+    - "<white>/pouchs saveitem <name> <gray>- save held item for rewards"
+    - "<white>/pouchs test <animation> [pouch]"
+    - "<white>/pouchs reload"

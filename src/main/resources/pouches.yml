@@ -1,0 +1,117 @@
+pouches:
+  common:
+    display-name: "<gradient:#bdc3c7:#ffffff><bold>Common Pouch</bold></gradient>"
+    item: CHEST
+    glow: false
+    animation: roulette_classic
+    rolls: 1
+    permission: ""
+    lore:
+      - "<gray>A simple pouch full of goodies."
+      - ""
+      - "<yellow>Right-click <gray>to open"
+      - "<yellow>Shift + Right-click <gray>to store virtually"
+    rewards:
+      diamonds:
+        type: ITEM
+        value: DIAMOND
+        weight: 15
+        min: 1
+        max: 3
+      iron:
+        type: ITEM
+        value: IRON_INGOT
+        weight: 40
+        min: 8
+        max: 24
+      money:
+        type: MONEY
+        weight: 30
+        min: 100
+        max: 500
+      points:
+        type: POINTS
+        weight: 10
+        min: 5
+        max: 20
+      xp:
+        type: EXP
+        weight: 25
+        min: 50
+        max: 200
+  rare:
+    display-name: "<gradient:#4facfe:#00f2fe><bold>Rare Pouch</bold></gradient>"
+    item: ENDER_CHEST
+    glow: true
+    animation: ring_classic
+    rolls: 2
+    permission: ""
+    lore:
+      - "<gray>Contains valuable rewards."
+      - ""
+      - "<yellow>Right-click <gray>to open"
+    rewards:
+      emeralds:
+        type: ITEM
+        value: EMERALD
+        weight: 30
+        min: 5
+        max: 16
+      gold:
+        type: CURRENCY
+        value: gold
+        weight: 25
+        min: 50
+        max: 250
+        display-name: "<gradient:#f6d365:#fda085>{amount} Gold</gradient>"
+        display-item: GOLD_INGOT
+      money:
+        type: MONEY
+        weight: 30
+        min: 1000
+        max: 5000
+      netherite:
+        type: ITEM
+        value: NETHERITE_INGOT
+        weight: 5
+        min: 1
+        max: 2
+  legendary:
+    display-name: "<gradient:#f6d365:#fda085:#ff0844><bold>Legendary Pouch</bold></gradient>"
+    item: NETHER_STAR
+    glow: true
+    animation: reveal_spiral
+    rolls: 1
+    permission: ""
+    lore:
+      - "<gray>Only the luckiest open these."
+      - ""
+      - "<yellow>Right-click <gray>to open"
+    rewards:
+      beacon:
+        type: ITEM
+        value: BEACON
+        weight: 10
+        min: 1
+        max: 1
+      jackpot:
+        type: MONEY
+        weight: 20
+        min: 25000
+        max: 100000
+        broadcast: true
+        message: "<gradient:#f6d365:#fda085>JACKPOT! You won big!"
+      command:
+        type: COMMAND
+        weight: 15
+        min: 1
+        max: 1
+        display-name: "<gradient:#a18cd1:#fbc2eb>Crate Key</gradient>"
+        display-item: TRIPWIRE_HOOK
+        commands:
+          - "give {player} tripwire_hook 1"
+      points:
+        type: POINTS
+        weight: 30
+        min: 100
+        max: 500
